@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abdulvahap Akdağ — Software Engineering Student specializing in AI, Machine Learning, Databases, and Backend Systems." />
+  <meta name="color-scheme" content="dark" />
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var qTheme = params.get("theme");
+        var saved = localStorage.getItem("portfolio-theme");
+        var theme = (qTheme === "light" || qTheme === "dark") ? qTheme : (saved === "light" || saved === "dark" ? saved : "dark");
+        document.querySelector('meta[name="color-scheme"]').content = theme;
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+  <title>Abdulvahap Akdağ — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to content</a>
+
+  <!-- Interactive Sky Canvas (Starry Night / Baby Blue Day) -->
+  <canvas id="sky-canvas" aria-hidden="true"></canvas>
+  <div class="sky-glow" aria-hidden="true"></div>
+
+  <!-- Minimal Floating Navigation -->
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Main navigation">
+      <a href="#top" class="brand" aria-label="Abdulvahap Akdağ Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Abdulvahap Akdağ</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#certifications" data-i18n="nav.certifications">Certifications</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button type="button" id="lang-toggle" class="icon-pill" aria-label="Switch language">
+          <span id="lang-label">TR</span>
+        </button>
+
+        <button type="button" id="theme-toggle" class="theme-pill" aria-label="Switch between Night and Day mode">
+          <span class="theme-option theme-option--to-day">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <span data-i18n="theme.day">Day</span>
+          </span>
+          <span class="theme-option theme-option--to-night">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+            <span data-i18n="theme.night">Night</span>
+          </span>
+        </button>
+
+        <button type="button" id="menu-toggle" class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero container">
+      <div class="hero-card surface">
+        <div class="hero-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.badge">Software Engineering Student • Istanbul, Türkiye</span>
+        </div>
+
+        <h1 class="hero-title">Abdulvahap Akdağ</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Building intelligent machine learning models, scalable relational databases, and secure networked applications.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">View Projects</a>
+          <a href="assets/Abdulvahap_Akdag_CV.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span data-i18n="hero.ctaCv">View CV (PDF)</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <a href="https://github.com/akdagVahap" target="_blank" rel="noopener" class="meta-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
+            </svg>
+            <span>github.com/akdagVahap</span>
+          </a>
+          <a href="https://linkedin.com/in/abdulvahap-akdag" target="_blank" rel="noopener" class="meta-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+            <span>linkedin.com/in/abdulvahap-akdag</span>
+          </a>
+          <a href="mailto:akdagvahapp3444@gmail.com" class="meta-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>akdagvahapp3444@gmail.com</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Compact Highlights Strip -->
+      <div class="stats-grid">
+        <div class="stat-card surface">
+          <div class="stat-value">6</div>
+          <div class="stat-label" data-i18n="stats.projects">Featured Projects</div>
+        </div>
+        <div class="stat-card surface">
+          <div class="stat-value">AI &amp; DB</div>
+          <div class="stat-label" data-i18n="stats.focus">ML Models &amp; SQL Systems</div>
+        </div>
+        <div class="stat-card surface">
+          <div class="stat-value">8</div>
+          <div class="stat-label" data-i18n="stats.certs">Certifications</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="section container">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="exp.heading">Experience &amp; Education</h2>
+        <p class="section-desc" data-i18n="exp.desc">Hands-on AI engineering internship and software engineering foundation.</p>
+      </div>
+
+      <div class="two-col-grid">
+        <article class="card surface">
+          <div class="card-top">
+            <div>
+              <span class="tag tag-accent" data-i18n="exp.internTag">Internship</span>
+              <h3 class="card-title" data-i18n="exp.role">Software Engineering Intern — AI Model Training</h3>
+              <p class="card-org">BLUESENSE AI · <span data-i18n="exp.loc">Istanbul YTU Teknopark, Türkiye (Remote)</span></p>
+            </div>
+            <span class="date-pill" data-i18n="exp.date">Jul 2025 – Aug 2025</span>
+          </div>
+          <ul class="bullet-list">
+            <li data-i18n="exp.b1">Engineered data collection and preprocessing pipelines for the SmartBeauty application, curating image datasets to optimize training quality.</li>
+            <li data-i18n="exp.b2">Trained and fine-tuned deep learning models (VGG16, ResNet50) via transfer learning, evaluating accuracy and classification metrics.</li>
+            <li data-i18n="exp.b3">Benchmarked model outputs and authored technical documentation translating error analyses into production recommendations.</li>
+          </ul>
+        </article>
+
+        <article class="card surface">
+          <div class="card-top">
+            <div>
+              <span class="tag" data-i18n="edu.tag">Education</span>
+              <h3 class="card-title" data-i18n="edu.degree">Bachelor of Software Engineering</h3>
+              <p class="card-org">Fatih Sultan Mehmet Vakif University · Istanbul, Türkiye</p>
+            </div>
+            <span class="date-pill">Sep 2023 – Jun 2027</span>
+          </div>
+          <p class="card-text" data-i18n="edu.summary">
+            Focused on software architecture, artificial intelligence, relational database systems, and secure distributed computing.
+          </p>
+          <div class="pill-group">
+            <span class="chip">Data Structures &amp; Algorithms</span>
+            <span class="chip">Operating Systems</span>
+            <span class="chip">Computer Networks &amp; Design</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <div class="section-head section-head--row">
+        <div>
+          <h2 class="section-title" data-i18n="proj.heading">Projects</h2>
+          <p class="section-desc" data-i18n="proj.desc">Selected work across machine learning, relational databases, and networked systems.</p>
+        </div>
+
+        <div class="filter-bar surface" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All</button>
+          <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false" data-i18n="filter.ai">AI &amp; ML</button>
+          <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false" data-i18n="filter.backend">Database &amp; Backend</button>
+          <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false" data-i18n="filter.systems">Systems &amp; Security</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card surface" data-category="ai">
+          <div class="project-top">
+            <span class="tag tag-accent">AI &amp; Machine Learning</span>
+            <span class="project-num">01</span>
+          </div>
+          <h3 class="card-title" data-i18n="p1.title">Discovering Active Fault Zones &amp; Classifying Aftershocks in Türkiye</h3>
+          <p class="card-text" data-i18n="p1.desc">
+            Multi-model seismic machine learning pipeline built on earthquake datasets across Türkiye.
+          </p>
+          <ul class="bullet-list">
+            <li data-i18n="p1.b1"><strong>Clustering:</strong> Identified and mapped active earthquake fault zones from seismic coordinates.</li>
+            <li data-i18n="p1.b2"><strong>Classification:</strong> Trained and compared models to separate mainshocks from aftershocks.</li>
+            <li data-i18n="p1.b3"><strong>Regression:</strong> Predicted the expected number of aftershocks generated by a mainshock.</li>
+          </ul>
+          <div class="pill-group">
+            <span class="chip">Python</span>
+            <span class="chip">Clustering</span>
+            <span class="chip">Classification</span>
+            <span class="chip">Regression</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card surface" data-category="backend">
+          <div class="project-top">
+            <span class="tag tag-accent">Database &amp; Backend</span>
+            <span class="project-num">02</span>
+          </div>
+          <h3 class="card-title" data-i18n="p2.title">Airline Reservation &amp; Management System</h3>
+          <p class="card-text" data-i18n="p2.desc">
+            End-to-end relational database architecture designed in Microsoft SQL Server (SSMS) with backend connectivity.
+          </p>
+          <ul class="bullet-list">
+            <li data-i18n="p2.b1">Designed 25 interconnected relational tables covering flights, passengers, bookings, crews, and operations.</li>
+            <li data-i18n="p2.b2">Authored complex SQL queries for reservation workflows and operational reporting.</li>
+            <li data-i18n="p2.b3">Built backend database connectivity code integrating the schema with application services.</li>
+          </ul>
+          <div class="pill-group">
+            <span class="chip">MS SQL Server (SSMS)</span>
+            <span class="chip">25-Table Schema</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Backend</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card surface" data-category="backend">
+          <div class="project-top">
+            <span class="tag">Desktop &amp; Database</span>
+            <span class="project-num">03</span>
+          </div>
+          <h3 class="card-title" data-i18n="p3.title">Accountant System</h3>
+          <p class="card-text" data-i18n="p3.desc">
+            Desktop financial management application backed by a multi-table MySQL database.
+          </p>
+          <ul class="bullet-list">
+            <li data-i18n="p3.b1">Implemented secure customer and accountant authentication and registration workflows.</li>
+            <li data-i18n="p3.b2">Engineered income/expense tracking and multi-role user management with a Swing GUI.</li>
+          </ul>
+          <div class="pill-group">
+            <span class="chip">Java</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">Swing GUI</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card surface" data-category="systems">
+          <div class="project-top">
+            <span class="tag">Cloud &amp; Networking</span>
+            <span class="project-num">04</span>
+          </div>
+          <h3 class="card-title" data-i18n="p4.title">Multiplayer Yahtzee Game</h3>
+          <p class="card-text" data-i18n="p4.desc">
+            Real-time networked multiplayer game deployed on AWS EC2 with a JavaFX client interface.
+          </p>
+          <ul class="bullet-list">
+            <li data-i18n="p4.b1">Architected client-server communication over TCP sockets hosted on AWS EC2.</li>
+            <li data-i18n="p4.b2">Used multithreading to support simultaneous player matchmaking and parallel game sessions.</li>
+          </ul>
+          <div class="pill-group">
+            <span class="chip">Java</span>
+            <span class="chip">JavaFX</span>
+            <span class="chip">AWS EC2</span>
+            <span class="chip">Sockets</span>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card surface" data-category="systems">
+          <div class="project-top">
+            <span class="tag">QA &amp; Cyber Security</span>
+            <span class="project-num">05</span>
+          </div>
+          <h3 class="card-title" data-i18n="p5.title">Reliabuy (Real Estate Web Application)</h3>
+          <p class="card-text" data-i18n="p5.desc">
+            Security auditing, penetration testing, and load testing for a real estate web platform.
+          </p>
+          <ul class="bullet-list">
+            <li data-i18n="p5.b1">Conducted OWASP ZAP assessments uncovering data leakage and broken access control risks.</li>
+            <li data-i18n="p5.b2">Ran load tests and collaborated on API security remediation to boost platform scalability.</li>
+          </ul>
+          <div class="pill-group">
+            <span class="chip">OWASP ZAP</span>
+            <span class="chip">Penetration Testing</span>
+            <span class="chip">Load Testing</span>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card surface" data-category="systems">
+          <div class="project-top">
+            <span class="tag">Algorithms &amp; Data Structures</span>
+            <span class="project-num">06</span>
+          </div>
+          <h3 class="card-title" data-i18n="p6.title">Treasure Hunt Game</h3>
+          <p class="card-text" data-i18n="p6.desc">
+            Interactive multi-level game engineered directly on top of custom-built data structures.
+          </p>
+          <ul class="bullet-list">
+            <li data-i18n="p6.b1">Built custom singly and doubly linked lists for multi-level map navigation.</li>
+            <li data-i18n="p6.b2">Implemented a Binary Search Tree (BST) with custom <code>getMax()</code> and <code>getMin()</code> score queries.</li>
+          </ul>
+          <div class="pill-group">
+            <span class="chip">Java</span>
+            <span class="chip">Linked Lists</span>
+            <span class="chip">Binary Search Tree</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="skills.heading">Skills</h2>
+        <p class="section-desc" data-i18n="skills.desc">Core languages, AI frameworks, database systems, and engineering tools.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card surface">
+          <h3 class="skill-title" data-i18n="sk.lang">Programming Languages</h3>
+          <div class="pill-group">
+            <span class="chip">Java</span>
+            <span class="chip">Python</span>
+            <span class="chip">C</span>
+            <span class="chip">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card surface">
+          <h3 class="skill-title" data-i18n="sk.ai">AI &amp; Machine Learning</h3>
+          <div class="pill-group">
+            <span class="chip">Clustering</span>
+            <span class="chip">Classification</span>
+            <span class="chip">Regression</span>
+            <span class="chip">Deep Learning</span>
+            <span class="chip">Transfer Learning (VGG16, ResNet50)</span>
+            <span class="chip">Data Preprocessing</span>
+          </div>
+        </div>
+
+        <div class="skill-card surface">
+          <h3 class="skill-title" data-i18n="sk.db">Databases &amp; Backend</h3>
+          <div class="pill-group">
+            <span class="chip">MS SQL Server (SSMS)</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">Relational DB Design</span>
+            <span class="chip">Complex SQL Queries</span>
+            <span class="chip">Backend Integration</span>
+          </div>
+        </div>
+
+        <div class="skill-card surface">
+          <h3 class="skill-title" data-i18n="sk.se">Software Engineering &amp; UI</h3>
+          <div class="pill-group">
+            <span class="chip">OOP</span>
+            <span class="chip">Data Structures &amp; Algorithms</span>
+            <span class="chip">Multithreading</span>
+            <span class="chip">JavaFX</span>
+            <span class="chip">Java Swing</span>
+          </div>
+        </div>
+
+        <div class="skill-card surface">
+          <h3 class="skill-title" data-i18n="sk.cloud">Cloud, Networking &amp; Security</h3>
+          <div class="pill-group">
+            <span class="chip">AWS EC2</span>
+            <span class="chip">Socket Programming</span>
+            <span class="chip">OWASP ZAP</span>
+            <span class="chip">Penetration &amp; Load Testing</span>
+            <span class="chip">Git &amp; GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section container">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="certs.heading">Certifications</h2>
+        <p class="section-desc" data-i18n="certs.desc">Workshops, bootcamps, and specialized training programs.</p>
+      </div>
+
+      <div class="certs-grid">
+        <div class="cert-card surface">
+          <span class="cert-org">ROKETSAN</span>
+          <p class="cert-name">YOLO Object Detection &amp; Tracking, Document Intelligence AI Agent Development, Sensor Fusion &amp; Autonomous Systems in Python (AI Workshop Series)</p>
+        </div>
+        <div class="cert-card surface">
+          <span class="cert-org">HUAWEI</span>
+          <p class="cert-name">Cloud AI Bootcamp</p>
+        </div>
+        <div class="cert-card surface">
+          <span class="cert-org">TURKCELL</span>
+          <p class="cert-name">Introduction to Data Science &amp; AI, Prompt Engineering</p>
+        </div>
+        <div class="cert-card surface">
+          <span class="cert-org">GARANTİ BBVA</span>
+          <p class="cert-name">Generative AI, GPT &amp; Prompt Engineering</p>
+        </div>
+        <div class="cert-card surface">
+          <span class="cert-org">UC IRVINE / COURSERA</span>
+          <p class="cert-name">Study Skills for University Success</p>
+        </div>
+        <div class="cert-card surface">
+          <span class="cert-org">CODERSPACE</span>
+          <p class="cert-name">Cloud &amp; DevOps Day</p>
+        </div>
+        <div class="cert-card surface">
+          <span class="cert-org">BTK AKADEMİ</span>
+          <p class="cert-name">Introduction to Generative AI, Custom GPTs, Version Control: Git &amp; GitHub</p>
+        </div>
+        <div class="cert-card surface">
+          <span class="cert-org">DANONE</span>
+          <p class="cert-name">Danone'de Bir Gün (Job Simulation)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="contact-card surface">
+        <div>
+          <h2 class="section-title" data-i18n="contact.heading">Let's Connect</h2>
+          <p class="section-desc" data-i18n="contact.desc">Open to software engineering internships, AI projects, and collaborations.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:akdagvahapp3444@gmail.com" class="btn btn-primary" data-i18n="contact.email">Send Email</a>
+          <a href="tel:+905369492144" class="btn btn-secondary">+90 536 949 2144</a>
+          <a href="https://linkedin.com/in/abdulvahap-akdag" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+          <a href="https://github.com/akdagVahap" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year">2026</span> Abdulvahap Akdağ</p>
+    <button type="button" id="motion-toggle" class="motion-btn" aria-label="Pause background sky animation">
+      <span data-i18n="motion.pause">Pause Sky</span>
+    </button>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
