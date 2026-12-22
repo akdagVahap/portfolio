@@ -186,11 +186,11 @@
           <span class="chapter-index mono">02 / SELECTED WORK</span>
           <h2 class="chapter-title" data-i18n="proj.heading">Selected <em>Projects</em></h2>
           <p class="chapter-desc" data-i18n="proj.desc">
-            Four engineered systems across seismic machine learning, relational databases, security testing, and desktop software.
+            Five engineered systems across seismic machine learning, CNN ensemble research, relational databases, security testing, and desktop software.
           </p>
 
           <div class="filter-stack" role="tablist" aria-label="Filter projects by category">
-            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All (4)</button>
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All (5)</button>
             <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false" data-i18n="filter.ai">AI &amp; ML</button>
             <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false" data-i18n="filter.backend">Database &amp; Backend</button>
             <button type="button" class="filter-btn" data-filter="security" role="tab" aria-selected="false" data-i18n="filter.security">QA &amp; Security</button>
@@ -222,17 +222,39 @@
             </div>
           </article>
 
-          <!-- Project 02 -->
+          <!-- Project 02 (NEW: Deep Learning Team Project) -->
+          <article class="u-card scroll-card project-feature" data-category="ai">
+            <div class="u-card-inner">
+              <div class="card-meta mono">
+                <span class="meta-accent">02 · PYTORCH · CUDA · DEEP LEARNING (TEAM PROJECT)</span>
+                <span>93.10% TEST ACCURACY</span>
+              </div>
+              <h3 class="card-title card-title--lg" data-i18n="p2.title">CNN Ensemble Diversity Study on Fashion-MNIST (Team Project)</h3>
+              <ul class="detail-list">
+                <li data-i18n="p2.b1">Built the <strong>PyTorch (CUDA)</strong> training pipeline on Google Colab and trained <strong>6 lightweight CNNs (421K params)</strong> on <strong>70,000 Fashion-MNIST images</strong> to compare seed diversity vs. bootstrap bagging via softmax probability averaging.</li>
+                <li data-i18n="p2.b2">Achieved <strong>93.10% test accuracy (+1.13 pp over best member)</strong> with the seed ensemble vs. <strong>92.11%</strong> for bootstrap, empirically showing that diversity improves accuracy only when member accuracy is preserved (~3× inference cost).</li>
+              </ul>
+              <div class="tag-row mono">
+                <span>PyTorch</span>
+                <span>CUDA</span>
+                <span>CNNs</span>
+                <span>Ensemble Learning</span>
+                <span>Google Colab</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
           <article class="u-card scroll-card project-feature" data-category="backend">
             <div class="u-card-inner">
               <div class="card-meta mono">
-                <span class="meta-accent">02 · MS SQL SERVER (SSMS) · BACKEND INTEGRATION</span>
+                <span class="meta-accent">03 · MS SQL SERVER (SSMS) · BACKEND INTEGRATION</span>
                 <span>25-TABLE SCHEMA</span>
               </div>
-              <h3 class="card-title card-title--lg" data-i18n="p2.title">Airline Reservation and Management System</h3>
+              <h3 class="card-title card-title--lg" data-i18n="p3.title">Airline Reservation and Management System</h3>
               <ul class="detail-list">
-                <li data-i18n="p2.b1">Architected and implemented a <strong>25-table relational database</strong> in Microsoft SQL Server (SSMS) modeling flights, reservations, passengers, crews, and airline operations.</li>
-                <li data-i18n="p2.b2">Authored complex multi-table SQL queries for booking workflows and operational reporting, paired with backend connectivity code integrating the schema into application services.</li>
+                <li data-i18n="p3.b1">Architected and implemented a <strong>25-table relational database</strong> in Microsoft SQL Server (SSMS) modeling flights, reservations, passengers, crews, and airline operations.</li>
+                <li data-i18n="p3.b2">Authored complex multi-table SQL queries for booking workflows and operational reporting, paired with backend connectivity code integrating the schema into application services.</li>
               </ul>
               <div class="tag-row mono">
                 <span>MS SQL Server (SSMS)</span>
@@ -243,17 +265,17 @@
             </div>
           </article>
 
-          <!-- Project 03 -->
+          <!-- Project 04 -->
           <article class="u-card scroll-card" data-category="security">
             <div class="u-card-inner">
               <div class="card-meta mono">
-                <span class="meta-accent">03 · QA &amp; CYBER SECURITY</span>
+                <span class="meta-accent">04 · QA &amp; CYBER SECURITY</span>
                 <span>OWASP ZAP · LOAD TESTING</span>
               </div>
-              <h3 class="card-title" data-i18n="p3.title">Reliabuy (Real Estate Web Application)</h3>
+              <h3 class="card-title" data-i18n="p4.title">Reliabuy (Real Estate Web Application)</h3>
               <ul class="detail-list">
-                <li data-i18n="p3.b1">Executed manual and automated security assessments using <strong>OWASP ZAP</strong> against vulnerabilities such as data leakage and broken access control, verifying that the platform <strong>passed all security checks</strong>.</li>
-                <li data-i18n="p3.b2">Performed concurrent load testing simulating <strong>hundreds of simultaneous users</strong> to validate server responsiveness, API security, and platform scalability under peak traffic.</li>
+                <li data-i18n="p4.b1">Executed manual and automated security assessments using <strong>OWASP ZAP</strong> against vulnerabilities such as data leakage and broken access control, verifying that the platform <strong>passed all security checks</strong>.</li>
+                <li data-i18n="p4.b2">Performed concurrent load testing simulating <strong>hundreds of simultaneous users</strong> to validate server responsiveness, API security, and platform scalability under peak traffic.</li>
               </ul>
               <div class="tag-row mono">
                 <span>QA &amp; Cyber Security</span>
@@ -263,17 +285,17 @@
             </div>
           </article>
 
-          <!-- Project 04 -->
+          <!-- Project 05 -->
           <article class="u-card scroll-card" data-category="backend">
             <div class="u-card-inner">
               <div class="card-meta mono">
-                <span class="meta-accent">04 · DESKTOP &amp; DATABASE</span>
+                <span class="meta-accent">05 · DESKTOP &amp; DATABASE</span>
                 <span>JAVA · MYSQL · SWING</span>
               </div>
-              <h3 class="card-title" data-i18n="p4.title">Accountant System</h3>
+              <h3 class="card-title" data-i18n="p5.title">Accountant System</h3>
               <ul class="detail-list">
-                <li data-i18n="p4.b1">Developed a desktop accounting application backed by a multi-table MySQL database supporting income/expense tracking and role-based user management.</li>
-                <li data-i18n="p4.b2">Implemented secure customer and accountant authentication and registration workflows using a Java Swing GUI.</li>
+                <li data-i18n="p5.b1">Developed a desktop accounting application backed by a multi-table MySQL database supporting income/expense tracking and role-based user management.</li>
+                <li data-i18n="p5.b2">Implemented secure customer and accountant authentication and registration workflows using a Java Swing GUI.</li>
               </ul>
               <div class="tag-row mono">
                 <span>Java</span>
@@ -305,14 +327,17 @@
               <div class="card-meta mono"><span class="meta-accent">AI &amp; ML</span></div>
               <h3 class="card-title" data-i18n="sk.ai">AI &amp; Machine Learning</h3>
               <div class="tag-row mono">
+                <span>PyTorch</span>
+                <span>CNNs</span>
+                <span>Ensemble Learning</span>
+                <span>Deep Learning</span>
+                <span>Transfer Learning (VGG16, ResNet50)</span>
                 <span>Clustering</span>
                 <span>Classification</span>
                 <span>Regression</span>
-                <span>Deep Learning</span>
-                <span>Transfer Learning (VGG16, ResNet50)</span>
                 <span>Data Cleaning</span>
                 <span>Feature Scaling (StandardScaler)</span>
-                <span>Dimensionality Reduction (PCA)</span>
+                <span>PCA</span>
               </div>
             </div>
           </article>
@@ -346,14 +371,17 @@
 
           <article class="u-card scroll-card">
             <div class="u-card-inner">
-              <div class="card-meta mono"><span class="meta-accent">ARCHITECTURE</span></div>
-              <h3 class="card-title" data-i18n="sk.se">Software Engineering &amp; UI</h3>
+              <div class="card-meta mono"><span class="meta-accent">ARCHITECTURE &amp; UI/UX</span></div>
+              <h3 class="card-title" data-i18n="sk.se">Software Engineering &amp; UI/UX</h3>
               <div class="tag-row mono">
                 <span>OOP</span>
                 <span>Data Structures &amp; Algorithms</span>
                 <span>Multithreading</span>
                 <span>JavaFX</span>
                 <span>Java Swing</span>
+                <span>Figma</span>
+                <span>UI/UX Prototyping</span>
+                <span>Heuristic Evaluation (HCI)</span>
               </div>
             </div>
           </article>
@@ -364,6 +392,7 @@
               <h3 class="card-title" data-i18n="sk.cloud">Cloud, Networking &amp; Security</h3>
               <div class="tag-row mono">
                 <span>AWS EC2</span>
+                <span>Google Colab (CUDA)</span>
                 <span>Socket Programming</span>
                 <span>Security &amp; Load Testing (OWASP ZAP)</span>
                 <span>Git &amp; GitHub</span>
