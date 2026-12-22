@@ -186,11 +186,11 @@
           <span class="chapter-index mono">02 / SELECTED WORK</span>
           <h2 class="chapter-title" data-i18n="proj.heading">Selected <em>Projects</em></h2>
           <p class="chapter-desc" data-i18n="proj.desc">
-            Five engineered systems across seismic machine learning, CNN ensemble research, relational databases, security testing, and desktop software.
+            Six engineered systems spanning full-stack precision agriculture, seismic ML, CNN ensembles, relational databases, and security testing.
           </p>
 
           <div class="filter-stack" role="tablist" aria-label="Filter projects by category">
-            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All (5)</button>
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All (6)</button>
             <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false" data-i18n="filter.ai">AI &amp; ML</button>
             <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false" data-i18n="filter.backend">Database &amp; Backend</button>
             <button type="button" class="filter-btn" data-filter="security" role="tab" aria-selected="false" data-i18n="filter.security">QA &amp; Security</button>
@@ -198,18 +198,41 @@
         </aside>
 
         <div class="chapter-content projects-editorial" id="projects-grid">
-          <!-- Project 01 -->
+          <!-- Project 01 (NEW: Ongoing Flagship) -->
+          <article class="u-card scroll-card project-feature" data-category="ai backend">
+            <div class="u-card-inner">
+              <div class="card-meta mono">
+                <span class="meta-accent">01 · BUILDING · FULL-STACK AI, GIS &amp; IOT</span>
+                <span>PYTORCH · FASTAPI · .NET · POSTGIS</span>
+              </div>
+              <h3 class="card-title card-title--lg" data-i18n="p1.title">Precision AgriTech Field Operations &amp; Crop Health Platform (Building)</h3>
+              <ul class="detail-list">
+                <li data-i18n="p1.b1">Building a full-stack precision agriculture platform unifying a <strong>PyTorch/ONNX FastAPI</strong> leaf-disease vision service (<strong>33 classes</strong> + Gemini LLM advisory), an <strong>ASP.NET Core</strong> backend, and a <strong>PostgreSQL/PostGIS</strong> spatial database for parcel polygons (<code>ST_Contains</code>) and <strong>React/Leaflet</strong> GIS mapping.</li>
+                <li data-i18n="p1.b2">Implemented an <strong>Open-Meteo</strong> weather ingestion pipeline, a dynamic <strong>FAO-56</strong> evapotranspiration (K<sub>c</sub>/water-deficit) irrigation scheduler, and simulated <strong>MQTT</strong> soil-moisture &amp; valve-actuation telemetry.</li>
+              </ul>
+              <div class="tag-row mono">
+                <span>PyTorch &amp; ONNX</span>
+                <span>FastAPI</span>
+                <span>ASP.NET Core</span>
+                <span>PostgreSQL / PostGIS</span>
+                <span>React &amp; Leaflet</span>
+                <span>MQTT</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
           <article class="u-card scroll-card project-feature" data-category="ai">
             <div class="u-card-inner">
               <div class="card-meta mono">
-                <span class="meta-accent">01 · PYTHON · MACHINE LEARNING · DATA SCIENCE</span>
+                <span class="meta-accent">02 · PYTHON · MACHINE LEARNING · DATA SCIENCE</span>
                 <span>95% PEAK ACCURACY</span>
               </div>
-              <h3 class="card-title card-title--lg" data-i18n="p1.title">Discovering Active Fault Zones and Classifying Aftershocks in Türkiye</h3>
+              <h3 class="card-title card-title--lg" data-i18n="p2.title">Discovering Active Fault Zones and Classifying Aftershocks in Türkiye</h3>
               <ul class="detail-list">
-                <li data-i18n="p1.b1">Cleaned and preprocessed <strong>60,000+ raw seismic records to 40,000+ validated samples</strong> across clustering (active fault zones), classification (mainshock vs. aftershock), and regression (aftershock count prediction).</li>
-                <li data-i18n="p1.b2">Trained and benchmarked multiple classification models, achieving a peak <strong>95% classification accuracy</strong> in separating mainshocks from aftershocks.</li>
-                <li data-i18n="p1.b3">Evaluated <strong>StandardScaler</strong>, <strong>4 feature-filtering strategies</strong>, and <strong>PCA</strong> across models—empirically identifying that PCA degraded accuracy on most models and retaining full scaled features for optimal performance.</li>
+                <li data-i18n="p2.b1">Cleaned and preprocessed <strong>60,000+ raw seismic records to 40,000+ validated samples</strong> across clustering (active fault zones), classification (mainshock vs. aftershock), and regression (aftershock count prediction).</li>
+                <li data-i18n="p2.b2">Trained and benchmarked multiple classification models, achieving a peak <strong>95% classification accuracy</strong> in separating mainshocks from aftershocks.</li>
+                <li data-i18n="p2.b3">Evaluated <strong>StandardScaler</strong>, <strong>4 feature-filtering strategies</strong>, and <strong>PCA</strong> across models—empirically identifying that PCA degraded accuracy on most models and retaining full scaled features for optimal performance.</li>
               </ul>
               <div class="tag-row mono">
                 <span>Python</span>
@@ -222,17 +245,17 @@
             </div>
           </article>
 
-          <!-- Project 02 (NEW: Deep Learning Team Project) -->
+          <!-- Project 03 -->
           <article class="u-card scroll-card project-feature" data-category="ai">
             <div class="u-card-inner">
               <div class="card-meta mono">
-                <span class="meta-accent">02 · PYTORCH · CUDA · DEEP LEARNING (TEAM PROJECT)</span>
+                <span class="meta-accent">03 · PYTORCH · CUDA · DEEP LEARNING (TEAM PROJECT)</span>
                 <span>93.10% TEST ACCURACY</span>
               </div>
-              <h3 class="card-title card-title--lg" data-i18n="p2.title">CNN Ensemble Diversity Study on Fashion-MNIST (Team Project)</h3>
+              <h3 class="card-title card-title--lg" data-i18n="p3.title">CNN Ensemble Diversity Study on Fashion-MNIST (Team Project)</h3>
               <ul class="detail-list">
-                <li data-i18n="p2.b1">Built the <strong>PyTorch (CUDA)</strong> training pipeline on Google Colab and trained <strong>6 lightweight CNNs (421K params)</strong> on <strong>70,000 Fashion-MNIST images</strong> to compare seed diversity vs. bootstrap bagging via softmax probability averaging.</li>
-                <li data-i18n="p2.b2">Achieved <strong>93.10% test accuracy (+1.13 pp over best member)</strong> with the seed ensemble vs. <strong>92.11%</strong> for bootstrap, empirically showing that diversity improves accuracy only when member accuracy is preserved (~3× inference cost).</li>
+                <li data-i18n="p3.b1">Built the <strong>PyTorch (CUDA)</strong> training pipeline on Google Colab and trained <strong>6 lightweight CNNs (421K params)</strong> on <strong>70,000 Fashion-MNIST images</strong> to compare seed diversity vs. bootstrap bagging via softmax probability averaging.</li>
+                <li data-i18n="p3.b2">Achieved <strong>93.10% test accuracy (+1.13 pp over best member)</strong> with the seed ensemble vs. <strong>92.11%</strong> for bootstrap, empirically showing that diversity improves accuracy only when member accuracy is preserved (~3× inference cost).</li>
               </ul>
               <div class="tag-row mono">
                 <span>PyTorch</span>
@@ -244,17 +267,17 @@
             </div>
           </article>
 
-          <!-- Project 03 -->
+          <!-- Project 04 -->
           <article class="u-card scroll-card project-feature" data-category="backend">
             <div class="u-card-inner">
               <div class="card-meta mono">
-                <span class="meta-accent">03 · MS SQL SERVER (SSMS) · BACKEND INTEGRATION</span>
+                <span class="meta-accent">04 · MS SQL SERVER (SSMS) · BACKEND INTEGRATION</span>
                 <span>25-TABLE SCHEMA</span>
               </div>
-              <h3 class="card-title card-title--lg" data-i18n="p3.title">Airline Reservation and Management System</h3>
+              <h3 class="card-title card-title--lg" data-i18n="p4.title">Airline Reservation and Management System</h3>
               <ul class="detail-list">
-                <li data-i18n="p3.b1">Architected and implemented a <strong>25-table relational database</strong> in Microsoft SQL Server (SSMS) modeling flights, reservations, passengers, crews, and airline operations.</li>
-                <li data-i18n="p3.b2">Authored complex multi-table SQL queries for booking workflows and operational reporting, paired with backend connectivity code integrating the schema into application services.</li>
+                <li data-i18n="p4.b1">Architected and implemented a <strong>25-table relational database</strong> in Microsoft SQL Server (SSMS) modeling flights, reservations, passengers, crews, and airline operations.</li>
+                <li data-i18n="p4.b2">Authored complex multi-table SQL queries for booking workflows and operational reporting, paired with backend connectivity code integrating the schema into application services.</li>
               </ul>
               <div class="tag-row mono">
                 <span>MS SQL Server (SSMS)</span>
@@ -265,17 +288,17 @@
             </div>
           </article>
 
-          <!-- Project 04 -->
+          <!-- Project 05 -->
           <article class="u-card scroll-card" data-category="security">
             <div class="u-card-inner">
               <div class="card-meta mono">
-                <span class="meta-accent">04 · QA &amp; CYBER SECURITY</span>
+                <span class="meta-accent">05 · QA &amp; CYBER SECURITY</span>
                 <span>OWASP ZAP · LOAD TESTING</span>
               </div>
-              <h3 class="card-title" data-i18n="p4.title">Reliabuy (Real Estate Web Application)</h3>
+              <h3 class="card-title" data-i18n="p5.title">Reliabuy (Real Estate Web Application)</h3>
               <ul class="detail-list">
-                <li data-i18n="p4.b1">Executed manual and automated security assessments using <strong>OWASP ZAP</strong> against vulnerabilities such as data leakage and broken access control, verifying that the platform <strong>passed all security checks</strong>.</li>
-                <li data-i18n="p4.b2">Performed concurrent load testing simulating <strong>hundreds of simultaneous users</strong> to validate server responsiveness, API security, and platform scalability under peak traffic.</li>
+                <li data-i18n="p5.b1">Executed manual and automated security assessments using <strong>OWASP ZAP</strong> against vulnerabilities such as data leakage and broken access control, verifying that the platform <strong>passed all security checks</strong>.</li>
+                <li data-i18n="p5.b2">Performed concurrent load testing simulating <strong>hundreds of simultaneous users</strong> to validate server responsiveness, API security, and platform scalability under peak traffic.</li>
               </ul>
               <div class="tag-row mono">
                 <span>QA &amp; Cyber Security</span>
@@ -285,17 +308,17 @@
             </div>
           </article>
 
-          <!-- Project 05 -->
+          <!-- Project 06 -->
           <article class="u-card scroll-card" data-category="backend">
             <div class="u-card-inner">
               <div class="card-meta mono">
-                <span class="meta-accent">05 · DESKTOP &amp; DATABASE</span>
+                <span class="meta-accent">06 · DESKTOP &amp; DATABASE</span>
                 <span>JAVA · MYSQL · SWING</span>
               </div>
-              <h3 class="card-title" data-i18n="p5.title">Accountant System</h3>
+              <h3 class="card-title" data-i18n="p6.title">Accountant System</h3>
               <ul class="detail-list">
-                <li data-i18n="p5.b1">Developed a desktop accounting application backed by a multi-table MySQL database supporting income/expense tracking and role-based user management.</li>
-                <li data-i18n="p5.b2">Implemented secure customer and accountant authentication and registration workflows using a Java Swing GUI.</li>
+                <li data-i18n="p6.b1">Developed a desktop accounting application backed by a multi-table MySQL database supporting income/expense tracking and role-based user management.</li>
+                <li data-i18n="p6.b2">Implemented secure customer and accountant authentication and registration workflows using a Java Swing GUI.</li>
               </ul>
               <div class="tag-row mono">
                 <span>Java</span>
@@ -328,14 +351,13 @@
               <h3 class="card-title" data-i18n="sk.ai">AI &amp; Machine Learning</h3>
               <div class="tag-row mono">
                 <span>PyTorch</span>
+                <span>ONNX</span>
                 <span>CNNs</span>
                 <span>Ensemble Learning</span>
-                <span>Deep Learning</span>
                 <span>Transfer Learning (VGG16, ResNet50)</span>
                 <span>Clustering</span>
                 <span>Classification</span>
                 <span>Regression</span>
-                <span>Data Cleaning</span>
                 <span>Feature Scaling (StandardScaler)</span>
                 <span>PCA</span>
               </div>
@@ -344,14 +366,16 @@
 
           <article class="u-card scroll-card skill-wide">
             <div class="u-card-inner">
-              <div class="card-meta mono"><span class="meta-accent">DATA</span></div>
+              <div class="card-meta mono"><span class="meta-accent">DATA &amp; BACKEND</span></div>
               <h3 class="card-title" data-i18n="sk.db">Databases &amp; Backend</h3>
               <div class="tag-row mono">
+                <span>ASP.NET Core</span>
+                <span>FastAPI</span>
+                <span>PostgreSQL / PostGIS</span>
                 <span>MS SQL Server (SSMS)</span>
                 <span>MySQL</span>
-                <span>Relational DB Design</span>
-                <span>Complex SQL Queries</span>
-                <span>Backend Integration</span>
+                <span>Relational &amp; Spatial DB Design</span>
+                <span>Complex SQL</span>
               </div>
             </div>
           </article>
@@ -364,6 +388,8 @@
                 <span>Java</span>
                 <span>Python</span>
                 <span>C</span>
+                <span>C#</span>
+                <span>TypeScript</span>
                 <span>SQL</span>
               </div>
             </div>
@@ -371,27 +397,30 @@
 
           <article class="u-card scroll-card">
             <div class="u-card-inner">
-              <div class="card-meta mono"><span class="meta-accent">ARCHITECTURE &amp; UI/UX</span></div>
-              <h3 class="card-title" data-i18n="sk.se">Software Engineering &amp; UI/UX</h3>
+              <div class="card-meta mono"><span class="meta-accent">FRONTEND, UI/UX &amp; CORE</span></div>
+              <h3 class="card-title" data-i18n="sk.se">Frontend, UI/UX &amp; Core</h3>
               <div class="tag-row mono">
+                <span>React</span>
+                <span>Leaflet GIS</span>
                 <span>OOP</span>
                 <span>Data Structures &amp; Algorithms</span>
                 <span>Multithreading</span>
-                <span>JavaFX</span>
-                <span>Java Swing</span>
+                <span>JavaFX &amp; Swing</span>
                 <span>Figma</span>
                 <span>UI/UX Prototyping</span>
-                <span>Heuristic Evaluation (HCI)</span>
+                <span>HCI Heuristic Evaluation</span>
               </div>
             </div>
           </article>
 
           <article class="u-card scroll-card skill-wide">
             <div class="u-card-inner">
-              <div class="card-meta mono"><span class="meta-accent">INFRA &amp; SEC</span></div>
-              <h3 class="card-title" data-i18n="sk.cloud">Cloud, Networking &amp; Security</h3>
+              <div class="card-meta mono"><span class="meta-accent">CLOUD, IOT &amp; SEC</span></div>
+              <h3 class="card-title" data-i18n="sk.cloud">Cloud, IoT &amp; Security</h3>
               <div class="tag-row mono">
                 <span>AWS EC2</span>
+                <span>Docker</span>
+                <span>MQTT</span>
                 <span>Google Colab (CUDA)</span>
                 <span>Socket Programming</span>
                 <span>Security &amp; Load Testing (OWASP ZAP)</span>
